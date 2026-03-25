@@ -1,0 +1,20 @@
+@import "tailwindcss"; /* Active Tailwind v4 */
+
+@theme {
+  /* nos couleurs personnalisées pour l'entreprise de maintenance */
+  --color-brand-dark: #1a202c;    /* Bleu nuit pro */
+  --color-brand-primary: #3182ce; /* Bleu technique */
+  --color-brand-accent: #38b2ac;  /* Cyan moderne */
+
+  /* notre typographie */
+  --font-sans: "Inter", "sans-serif";
+}
+
+@layer components {
+  /* notre classe personnalisée (Custom Class) demandée */
+  .btn-maintenance {
+    @apply px-6 py-3 bg-brand-primary text-white font-semibold rounded-lg 
+           hover:bg-brand-dark transition duration-300 ease-in-out 
+           shadow-md active:scale-95 flex items-center justify-center gap-2;
+  }
+}

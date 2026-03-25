@@ -1,0 +1,16 @@
+{
+  "name": "maintenance",
+  "version": "1.0.0",
+  "description": "Maintenance Informatique",
+  "main": "index.js",
+  "scripts": {
+    "watch": "tailwindcss -i ./src/input.css -o ./dist/style.css --watch"
+  },
+  "keywords": [],
+  "author": "Sandra",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "tailwindcss": "^4.0.0"
+  }
+}

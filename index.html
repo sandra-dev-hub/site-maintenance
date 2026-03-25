@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<!-- indique aux navigateurs et aux robots que notre site est en français et class="scroll-smooth" rend le défilement fluide -->
+<html lang="fr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maintenance & Réseau</title>
+    
+    <link href="./dist/style.css" rel="stylesheet">
+</head>
+<body class="bg-gray-50 text-gray-800 font-sans">
+
+    <nav class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex justify-between h-16 items-center">
+            <div class="text-2xl font-bold text-brand-primary">TSAmaintenance</div>
+            
+            <div class="hidden md:flex space-x-6">
+                <a href="#services" class="hover:text-brand-primary transition">Services</a>
+                <a href="#contact" class="hover:text-brand-primary transition">Contact</a>
+            </div>
+
+            <button class="btn-maintenance text-sm">
+                 enregistrement
+            </button>
+        </div>
+    </nav>
+
+    <header class="bg-brand-dark text-white py-16 md:py-24 px-4 overflow-hidden">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+            
+            <div class="text-left z-10">
+                <h1 class="text-3xl md:text-5xl font-extrabold mb-6 leading-tight">
+                    Dépannage et Maintenance de vos <span class="text-brand-accent">Parcs Informatiques</span>
+                </h1>
+                <p class="text-base md:text-lg text-gray-300 mb-8 max-w-xl">
+                    Assistance technique sur site ou à distance au Cameroun.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <a href="#services" class="btn-maintenance">Voir nos services</a>
+                    <a href="#contact" class="px-6 py-3 border border-white rounded-lg hover:bg-white hover:text-brand-dark transition duration-300 flex items-center justify-center">
+                        Contacter un expert
+                    </a>
+                </div>
+            </div>
+
+            <div class="relative rounded-xl shadow-2xl border-4 border-gray-700 aspect-[4/3] w-full overflow-hidden bg-gray-900">
+                
+                <div class="slide-maison absolute inset-0 transition-opacity duration-1000 opacity-100 z-10">
+                    <img src="./images/photo1.jpg" alt="Maintenance 1" class="w-full h-full object-cover">
+                </div>
+                
+                <div class="slide-maison absolute inset-0 transition-opacity duration-1000 opacity-0 z-0">
+                    <img src="./images/photo2.jpg" alt="Maintenance 2" class="w-full h-full object-cover">
+                </div>
+                
+                <div class="slide-maison absolute inset-0 transition-opacity duration-1000 opacity-0 z-0">
+                    <img src="./images/photo3.jpg" alt="Maintenance 3" class="w-full h-full object-cover">
+                </div>
+
+            </div>
+
+        </div>
+    </header>
+
+    <main id="services" class="max-w-7xl mx-auto px-4 py-16 sm:px-6 lg:px-8">
+        <h2 class="text-3xl font-bold text-center text-gray-900 mb-12">Nos Expertises</h2>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="bg-white p-6 rounded-xl shadow-md border-t-4 border-brand-primary hover:shadow-lg transition">
+                <div class="text-3xl mb-4">💻</div>
+                <h3 class="text-xl font-bold text-brand-dark mb-2">Maintenance PC & Serveurs</h3>
+                <p class="text-gray-600">Nettoyage système, suppression de virus, et optimisation matérielle de vos ordinateurs de bureau.</p>
+            </div>
+
+            <div class="bg-white p-6 rounded-xl shadow-md border-t-4 border-brand-accent hover:shadow-lg transition">
+                <div class="text-3xl mb-4">📡</div>
+                <h3 class="text-xl font-bold text-brand-dark mb-2">Déploiement Réseau Cisco</h3>
+                <p class="text-gray-600">Câblage structuré, configuration de routeurs et switchs (VLAN, adressage VLSM) pour PME.</p>
+            </div>
+
+            <div class="bg-white p-6 rounded-xl shadow-md border-t-4 border-brand-primary hover:shadow-lg transition">
+                <div class="text-3xl mb-4">🛡️</div>
+                <h3 class="text-xl font-bold text-brand-dark mb-2">Cybersécurité</h3>
+                <p class="text-gray-600">Sauvegardes chiffrées, pare-feu et sécurisation de vos données critiques d'entreprise.</p>
+            </div>
+        </div>
+    </main>
+
+    <footer id="contact" class="bg-brand-dark text-white pt-12 pb-6 px-4">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8 border-b border-gray-700 pb-8">
+            
+            <div>
+                <h3 class="text-xl font-bold mb-4 text-brand-accent">TSAmaintenance</h3>
+                <p class="text-gray-400 mb-4 text-sm">
+                    Votre partenaire de confiance pour la maintenance informatique et l'installation réseau au Cameroun.
+                </p>
+                <ul class="space-y-2 text-sm text-gray-300">
+                    <li class="flex items-center gap-2">📞 +237 653 85 85 86</li>
+                    <li class="flex items-center gap-2">✉️ towasandra@gmail.com</li>
+                    <li class="flex items-center gap-2">📍 Bafoussam-Cameroun.</li>
+                </ul>
+            </div>
+
+            <div>
+                <h3 class="text-lg font-semibold mb-4 text-white">Liens Rapides</h3>
+                <ul class="space-y-2 text-sm">
+                    <li><a href="#" class="text-gray-300 hover:text-brand-accent transition">Accueil</a></li>
+                    <li><a href="#services" class="text-gray-300 hover:text-brand-accent transition">Nos Services</a></li>
+                    <li><a href="#contact" class="text-gray-300 hover:text-brand-accent transition">Nous Contacter</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h3 class="text-lg font-semibold mb-4 text-white">Disponibilité</h3>
+                <ul class="space-y-2 text-sm text-gray-300">
+                    <li class="flex justify-between">
+                        <span>Lundi - Vendredi :</span>
+                        <span class="text-white">08h00 - 18h00</span>
+                    </li>
+                    <li class="flex justify-between">
+                        <span>Samedi :</span>
+                        <span class="text-white">09h00 - 14h00</span>
+                    </li>
+                    <li class="flex justify-between text-brand-accent">
+                        <span>Urgence Réseau :</span>
+                        <span>Support 7j/7</span>
+                    </li>
+                </ul>
+            </div>
+
+        </div>
+
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center mt-6 text-xs text-gray-500">
+            <p>&copy; 2026 TSAmaintenance. Tous droits réservés.</p>
+            <p>Conçu par Sandra Dev</p>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function() {
+            // On attrape toutes nos images
+            const slides = document.querySelectorAll('.slide-maison');
+            let indexActuel = 0;
+
+            function changerImage() {
+                // 1. On cache l'image actuelle (opacité 0 et z-index 0)
+                slides[indexActuel].classList.remove('opacity-100', 'z-10');
+                slides[indexActuel].classList.add('opacity-0', 'z-0');
+
+                // 2. On passe à la suivante (si on est au bout, on revient à zéro)
+                indexActuel = (indexActuel + 1) % slides.length;
+
+                // 3. On affiche la nouvelle image (opacité 100 et z-index 10 pour la mettre devant)
+                slides[indexActuel].classList.remove('opacity-0', 'z-0');
+                slides[indexActuel].classList.add('opacity-100', 'z-10');
+            }
+
+            // Faire défiler toutes les 4 secondes (4000ms)
+            setInterval(changerImage, 4000);
+        });
+    </script>
+
+</body>
+</html>
